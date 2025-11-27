@@ -1,0 +1,1 @@
+Execute os algoritmos Júpiter que esta no Arquivo envia.ipynb para enviar mensagens automáticas no WhatsApp e E-mail.
